@@ -34,15 +34,15 @@
 
 | 대시보드 (어두운 화면, 기본) | 대시보드 (밝은 화면) |
 |---|---|
-| ![대시보드, 어두운 화면: 요약 3칸, 서비스 줄 10개(종류별 아이콘), 최근 알림, 운영 지표 숫자 타일, 오늘 확인할 것, 최근 변경](docs/screenshots/dashboard-dark.png) | ![대시보드, 밝은 화면](docs/screenshots/dashboard-light.png) |
+| ![대시보드, 어두운 화면: 요약 3칸, 서비스 줄 11개(종류별 아이콘), 최근 알림, 운영 지표 숫자 타일, 오늘 확인할 것, 최근 변경](docs/screenshots/dashboard-dark.png) | ![대시보드, 밝은 화면](docs/screenshots/dashboard-light.png) |
 
 | 서비스 상세 (Keychats) | 서비스 페이지: 점검별 카드 |
 |---|---|
-| ![서비스 상세: 지표 4칸, 점검별 24시간 응답 선·15분 성공/실패 칸·30일 막대](docs/screenshots/service-detail.png) | ![서비스 페이지: 점검 21개 카드와 30일 막대](docs/screenshots/services.png) |
+| ![서비스 상세: 지표 4칸, 점검별 24시간 응답 선·15분 성공/실패 칸·30일 막대](docs/screenshots/service-detail.png) | ![서비스 페이지: 점검 23개 카드와 30일 막대](docs/screenshots/services.png) |
 
 | 서비스 추가 팝업 (빈 입력칸) | 운영 지표 확대 팝업 (HTTP 평균 응답 · 겹쳐 보기) |
 |---|---|
-| ![서비스 추가 팝업: 주소·이름·설명·종류(아이콘)·상태 확인 주소·운영자 동의·관리자 토큰](docs/screenshots/add-service.png) | ![운영 지표 확대: 서비스 10개 일평균 응답 선과 범례 버튼, 순위·서비스별 탭](docs/screenshots/metric-zoom.png) |
+| ![서비스 추가 팝업: 주소·이름·설명·종류(아이콘)·상태 확인 주소·운영자 동의·관리자 토큰](docs/screenshots/add-service.png) | ![운영 지표 확대: 서비스 11개 일평균 응답 선과 범례 버튼, 순위·서비스별 탭](docs/screenshots/metric-zoom.png) |
 
 | 휴대폰 (390px) | 월간 가용성 보고서 |
 |---|---|
