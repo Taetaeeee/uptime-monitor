@@ -2,7 +2,7 @@
 
 [![test](https://github.com/Taetaeeee/uptime-monitor/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/Taetaeeee/uptime-monitor/actions/workflows/test.yml)
 
-실제로 운영 중인 웹 서비스 **11개(점검 23개)**를 5분마다 점검하고, 장애를 감지·기록하고,
+실제로 운영 중인 웹 서비스 11개(점검 23개)를 5분마다 점검하고, 장애를 감지·기록하고,
 가동률과 장애 이력을 **공개 대시보드**와 **월간·주간 보고서**로 보여 주는 포트폴리오 프로젝트입니다.
 
 - **대시보드 (라이브):** https://status-monitor.nalzzoaleph26.workers.dev
